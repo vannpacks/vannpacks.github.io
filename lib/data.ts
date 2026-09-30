@@ -44,15 +44,15 @@ export const selectedPublications = [
 ];
 
 export const news = [
-  { date: "Sep 2026", text: "Received the NTU Presidential Award for Graduate Students, a university-wide recognition of outstanding academic and research achievement (top 1\% of graduate students)." },
-  { date: "Aug 2026", text: "Analyze–Experiment–Resituate accepted to UIST ’26." },
-  { date: "May 2026", text: "Awarded the Taiwan–Cornell Scholarship for doctoral study at Cornell." },
-  { date: "Mar 2026", text: "MoveTogether received a CHI ’26 Honorable Mention Award." },
-  { date: "Jan 2026", text: "Invited talk at the University of Tokyo on longitudinal creativity-workflow support." },
-  { date: "Jan 2026", text: "MoveTogether accepted to CHI ’26." },
-  { date: "Jul 2025", text: "GenTune accepted to UIST ’25." },
-  { date: "May 2025", text: "Wandering Spirit won first place in the CHI ’25 Student Game Competition." },
-  { date: "Jan 2025", text: "AIdeation accepted to CHI ’25." },
+  { date: "Sep 2026", text: "🏆🎉 Received the NTU Presidential Award for Graduate Students (top 1\%)." },
+  { date: "Aug 2026", text: "🎨🎉 Analyze–Experiment–Resituate accepted to UIST ’26." },
+  { date: "May 2026", text: "🎓✨ Awarded the Taiwan–Cornell Scholarship for doctoral study at Cornell." },
+  { date: "Mar 2026", text: "🏆🎉 MoveTogether received a CHI ’26 Honorable Mention Award." },
+  { date: "Jan 2026", text: "🎤🏫 Invited talk at the University of Tokyo on longitudinal creativity-workflow support." },
+  { date: "Jan 2026", text: "🤖🎉 MoveTogether accepted to CHI ’26." },
+  { date: "Jul 2025", text: "📝✨ GenTune accepted to UIST ’25." },
+  { date: "May 2025", text: "🏆🎮 Wandering Spirit won first place in the CHI ’25 Student Game Competition." },
+  { date: "Jan 2025", text: "🤖🎉 AIdeation accepted to CHI ’25." },
 ];
 
 export const education = [
