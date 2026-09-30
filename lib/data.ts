@@ -44,6 +44,7 @@ export const selectedPublications = [
 ];
 
 export const news = [
+  { date: "Sep 2026", text: "Received the NTU Presidential Award for Graduate Students, a university-wide recognition of outstanding academic and research achievement (top 1\% of graduate students)." },
   { date: "Aug 2026", text: "Analyze–Experiment–Resituate accepted to UIST ’26." },
   { date: "May 2026", text: "Awarded the Taiwan–Cornell Scholarship for doctoral study at Cornell." },
   { date: "Mar 2026", text: "MoveTogether received a CHI ’26 Honorable Mention Award." },
@@ -141,6 +142,7 @@ export const experience = [
 ];
 
 export const awards = [
+  { year: "2026", title: "NTU Presidential Award for Graduate Students", detail: "National Taiwan University · Top 1% of master’s and doctoral students in the college" },
   { year: "2026", title: "Taiwan–Cornell Scholarship", detail: "Ministry of Education, Taiwan and Cornell University" },
   { year: "2026", title: "NSTC Overseas Conference Travel Grant", detail: "MoveTogether at CHI ’26" },
   { year: "2026", title: "Honorable Mention Award", detail: "MoveTogether, CHI ’26" },
