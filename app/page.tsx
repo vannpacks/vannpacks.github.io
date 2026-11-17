@@ -3,7 +3,7 @@ import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import { SiGooglescholar } from "react-icons/si";
 import Link from "next/link";
 import Image from "next/image";
-import { about, news, experience, selectedPublications } from "@/lib/data";
+import { about, news, experience, selectedPublications, mentees } from "@/lib/data";
 import BioText from "@/components/BioText";
 
 function SocialLink({ href, icon, label }: { href: string; icon: React.ReactNode; label: string }) {
@@ -133,6 +133,29 @@ export default function About() {
             </div>
           ))}
         </div>
+      </section>
+
+      <section className="mb-16" aria-labelledby="mentoring-heading">
+        <h2 id="mentoring-heading" className="text-xs font-semibold tracking-widest uppercase mb-5" style={{ color: "var(--accent)" }}>
+          Mentoring
+        </h2>
+        <ul className="space-y-3">
+          {mentees.map((mentee) => (
+            <li key={mentee.website}>
+              <a
+                href={mentee.website}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="card flex items-center justify-between gap-4 p-4 group focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
+              >
+                <span className="text-base font-medium group-hover:[color:var(--accent)] transition-colors">
+                  {mentee.name}
+                </span>
+                <ExternalLink size={16} aria-hidden="true" className="flex-shrink-0" style={{ color: "var(--text-muted)" }} />
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section>

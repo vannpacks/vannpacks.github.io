@@ -141,6 +141,10 @@ export const experience = [
   { role: "Technical Lead & Artist", org: "Moonshine Studio", years: "2020 – 2022" },
 ];
 
+export const mentees = [
+  { name: "Doria Wei Cai", website: "https://doriacai.space/" },
+];
+
 export const awards = [
   { year: "2026", title: "NTU Presidential Award for Graduate Students", detail: "National Taiwan University · Top 1% of master’s and doctoral students in the college" },
   { year: "2026", title: "Taiwan–Cornell Scholarship", detail: "Ministry of Education, Taiwan and Cornell University" },
