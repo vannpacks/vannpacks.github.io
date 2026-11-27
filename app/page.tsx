@@ -140,21 +140,32 @@ export default function About() {
           Mentoring
         </h2>
         <ul className="space-y-3">
-          {mentees.map((mentee) => (
-            <li key={mentee.website}>
-              <a
-                href={mentee.website}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="card flex items-center justify-between gap-4 p-4 group focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
-              >
-                <span className="text-base font-medium group-hover:[color:var(--accent)] transition-colors">
-                  {mentee.name}
-                </span>
-                <ExternalLink size={16} aria-hidden="true" className="flex-shrink-0" style={{ color: "var(--text-muted)" }} />
-              </a>
-            </li>
-          ))}
+          {mentees.map(({ name, affiliation, website }) => {
+            const label = (
+              <span className="text-base font-medium group-hover:[color:var(--accent)] transition-colors">
+                {name}
+                {affiliation && <span className="font-normal text-[var(--text-muted)]"> @ {affiliation}</span>}
+              </span>
+            );
+
+            return (
+              <li key={name}>
+                {website ? (
+                  <a
+                    href={website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="card flex items-center justify-between gap-4 p-4 group focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
+                  >
+                    {label}
+                    <ExternalLink size={16} aria-hidden="true" className="flex-shrink-0" style={{ color: "var(--text-muted)" }} />
+                  </a>
+                ) : (
+                  <div className="card p-4">{label}</div>
+                )}
+              </li>
+            );
+          })}
         </ul>
       </section>
 

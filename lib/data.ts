@@ -141,8 +141,15 @@ export const experience = [
   { role: "Technical Lead & Artist", org: "Moonshine Studio", years: "2020 – 2022" },
 ];
 
-export const mentees = [
+export const mentees: { name: string; affiliation?: string; website?: string }[] = [
   { name: "Doria Wei Cai", website: "https://doriacai.space/" },
+  { name: "Austin Chiu", affiliation: "NVIDIA" },
+  {
+    name: "TsaiHsuan Lin",
+    affiliation: "NTU",
+    website: "https://scholar.google.com/citations?user=-6AsqWEAAAAJ&hl=en&oi=ao",
+  },
+  { name: "An-Ru Cheng", affiliation: "NTU" },
 ];
 
 export const awards = [
