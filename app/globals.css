@@ -101,3 +101,56 @@ body {
   border-color: rgba(167, 139, 250, 0.3);
   color: var(--accent);
 }
+
+/* ── Writing: article body ─────────────────────────────── */
+.post-body {
+  color: var(--text);
+  font-size: 1.0625rem;
+  line-height: 1.8;
+}
+.post-body > * + * { margin-top: 1.25em; }
+.post-body h2 { font-size: 1.5rem; font-weight: 700; line-height: 1.3; margin-top: 2.25em; }
+.post-body h3 { font-size: 1.2rem; font-weight: 600; line-height: 1.4; margin-top: 1.75em; }
+.post-body h4 { font-weight: 600; margin-top: 1.5em; }
+.post-body p, .post-body li { color: #c8c8d8; }
+.post-body strong { color: var(--text); font-weight: 600; }
+.post-body a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(167, 139, 250, 0.4);
+}
+.post-body a:hover { text-decoration-color: var(--accent); }
+.post-body ul { list-style: disc; padding-left: 1.5em; }
+.post-body ol { list-style: decimal; padding-left: 1.5em; }
+.post-body li + li { margin-top: 0.4em; }
+.post-body li::marker { color: var(--text-muted); }
+.post-body blockquote {
+  border-left: 2px solid var(--accent);
+  padding-left: 1.25em;
+  color: var(--text-muted);
+  font-style: italic;
+}
+.post-body code {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.875em;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.1em 0.4em;
+}
+.post-body pre {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1em 1.25em;
+  overflow-x: auto;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.post-body pre code { background: none; border: 0; padding: 0; font-size: inherit; }
+.post-body img { border-radius: 12px; border: 1px solid var(--border); max-width: 100%; }
+.post-body hr { border: 0; border-top: 1px solid var(--border); margin: 3em 0; }
+.post-body table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.post-body th, .post-body td { border-bottom: 1px solid var(--border); padding: 0.5em 0.75em; text-align: left; }
+.post-body th { color: var(--text); font-weight: 600; }

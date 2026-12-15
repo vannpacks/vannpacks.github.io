@@ -9,7 +9,11 @@ const links = [
   { href: "/", label: "About" },
   { href: "/cv", label: "CV" },
   { href: "/publications", label: "Publications" },
+  { href: "/writing", label: "Writing" },
 ];
+
+const isActive = (pathname: string, href: string) =>
+  href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
 
 export default function Nav() {
   const pathname = usePathname();
@@ -34,7 +38,7 @@ export default function Nav() {
       {/* Desktop nav */}
       <nav className="hidden md:flex items-center gap-8">
         {links.map((link) => {
-          const active = pathname === link.href;
+          const active = isActive(pathname, link.href);
           return (
             <Link
               key={link.href}
@@ -69,7 +73,7 @@ export default function Nav() {
           style={{ background: "var(--bg-2)", borderBottom: "1px solid var(--border)" }}
         >
           {links.map((link) => {
-            const active = pathname === link.href;
+            const active = isActive(pathname, link.href);
             return (
               <Link
                 key={link.href}
