@@ -17,7 +17,7 @@ export const selectedPublications = [
     title: "Analyze–Experiment–Resituate: An AI-Assisted Art Style Exploration Framework for Professional Digital Artists",
     venue: "UIST ’26",
     award: null,
-    paperurl: "/publication/UIST26_AER_Main_compressed.pdf",
+    paperurl: "https://dl.acm.org/doi/full/10.1145/3830398.3830574",
     teaser: "/publication/UIST26_AER.png",
   },
   {

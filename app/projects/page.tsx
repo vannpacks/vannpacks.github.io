@@ -21,7 +21,7 @@ const projects: Project[] = [
     desc: "An AI-assisted art-style exploration framework that helps professional digital artists interpret references, experiment with stylistic possibilities, and reflect on emerging styles.",
     tags: ["Generative AI", "Digital Art", "Field Study"],
     category: "research",
-    link: "/publication/UIST26_AER_Main_compressed.pdf",
+    link: "https://dl.acm.org/doi/full/10.1145/3830398.3830574",
     year: "2026",
   },
   {

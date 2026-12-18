@@ -6,7 +6,7 @@ permalink: /publication/2026-analyze-experiment-resituate
 excerpt: "UIST '26 full paper on AI-assisted art style exploration."
 date: 2026-11-02
 venue: "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST ’26)."
-paperurl: '/publication/UIST26_AER_Main_compressed.pdf'
+paperurl: 'https://dl.acm.org/doi/full/10.1145/3830398.3830574'
 # citation: 'Wen-Fan Wang, et al. (2026). "Analyze-Experiment-Resituate: An AI-assisted Art Style Exploration Framework for Professional Digital Artists." <i>Proceedings of the ACM Symposium on User Interface Software and Technology (UIST ’26)</i>.'
 authors:
   - <u>Wen-Fan Wang</u>*, Tsai-Hsuan Lin*, Chi-Lan Yang, An-Ru Cheng, Bing-Yu Chen.
