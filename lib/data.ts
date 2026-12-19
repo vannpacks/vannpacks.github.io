@@ -44,6 +44,7 @@ export const selectedPublications = [
 ];
 
 export const news = [
+  { date: "Dec 2026", text: "🎨🎉 Context Cards accepted to CHI ’27." },
   { date: "Sep 2026", text: "🏆🎉 Received the NTU Presidential Award for Graduate Students (top 1\%)." },
   { date: "Aug 2026", text: "🎨🎉 Analyze–Experiment–Resituate accepted to UIST ’26." },
   { date: "May 2026", text: "🎓✨ Awarded the Taiwan–Cornell Scholarship for doctoral study at Cornell." },
