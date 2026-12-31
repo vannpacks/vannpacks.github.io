@@ -1,6 +1,12 @@
 import Image from "next/image";
 import { ExternalLink } from "lucide-react";
 import { getPublications } from "@/lib/publications";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Publications",
+  description: "Publications by Wen-Fan (Vann) Wang in human–computer interaction, generative AI, and mixed reality.",
+};
 
 export default function Publications() {
   const publications = getPublications();
@@ -13,7 +19,7 @@ export default function Publications() {
           Publications
         </h1>
         <p className="text-sm" style={{ color: "var(--text-muted)" }}>
-          {publications.length} publications
+          {publications.length} peer-reviewed papers, posters, and demos spanning human–AI collaboration, creativity support, and mixed reality. My name is underlined.
         </p>
       </div>
 
@@ -59,7 +65,7 @@ export default function Publications() {
                       />
                     )}
 
-                    <p className="text-sm italic mb-4" style={{ color: "var(--text-muted)" }}>
+                    <p className="text-sm italic mb-4 leading-relaxed" style={{ color: "var(--text-muted)" }}>
                       {pub.venue}
                     </p>
 
