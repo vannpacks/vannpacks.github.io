@@ -19,6 +19,13 @@ export const about = {
 
 export const selectedPublications = [
   {
+    title: "Context Cards: Understanding How Artists Use Materialized Context to Steer AI Feedback and Reassess Their Creative Intentions",
+    venue: "CHI '27",
+    award: null,
+    paperurl: "https://arxiv.org/abs/2612.49073",
+    teaser: "/publication/CHI27_ContextCard.png",
+  },
+  {
     title: "MoveTogether: Exploring Physical Co-op Gameplay in Mixed-Reality",
     venue: "CHI '26",
     award: "Honorable Mention",
